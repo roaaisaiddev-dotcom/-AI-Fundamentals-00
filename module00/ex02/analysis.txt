@@ -1,0 +1,89 @@
+1. NOTICE PERIOD IN THE LEASE
+Article 6.1: "The tenant may end the agreement at any time, subject to a notice
+period of THREE (3) MONTHS." Form: recorded delivery with acknowledgement of
+receipt, bailiff's notice, or hand delivery against a signed receipt.
+This matches the general rule of Article L-212: "The tenant must then respect a
+notice period of three months, except in the cases provided for in Article
+L-213." The lease does not mention the exceptions, but Article L-210 says the
+Code's provisions are mandatory: "no contract may depart from them to the
+detriment of the tenant." Article 6.1 therefore cannot block a reduced period.
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s):
+  (a) Main reason: the home ([RENTED FLAT ADDRESS], Light City, Ursa Minor
+      Beta, lease section II) is in Light City, which is listed in the
+      Appendix. Article L-213, 1°: "the home is located in a high-demand
+      rental area, as listed in the appendix to this title". No personal
+      circumstance is required.
+  (b) Possible secondary reason: Article L-213, 2°: "the tenant gets a first
+      job, is relocated by their employer, loses their job, or finds a new job
+      after losing one". The tenant says they are relocating with their
+      employer (Lumio) to Magrathea. The Code does not say whether following a
+      company HQ move counts as being "relocated by their employer", so this
+      is supporting only; attach an employer letter if cited.
+  (c) Not applicable on the facts given: L-213 3° (doctor-certified health
+      reason) and 4° (galactic solidarity allowance).
+  Landlord approval: not required. Article L-213 sets only a formal condition:
+  "A tenant who claims a reduced notice period must state the reason in their
+  notice letter and provide proof of it when sending the letter. Otherwise,
+  the three-month notice period applies." The letter must state the reason
+  (home in a high-demand area, Light City, Appendix) and enclose proof (e.g.
+  a copy of the lease showing the address). If these are met, the notice
+  period is one month; if not, it is three months.
+  Resulting notice period: ONE (1) MONTH.
+- Article(s) of the Housing Code: L-210, L-212, L-213 (1°; 2° as secondary)
+  and the Appendix. (Magrathea, the destination, is not on the list, which is
+  irrelevant: only the location of the rented home counts.)
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in 0 days (assumption: hand delivery
+  against a signed receipt, permitted by Article L-214)
+- Earliest possible departure: in 1 month (28 to 31 days depending on the
+  calendar month, so at most 31 days from today)
+- Compatible with the move in 5 weeks: yes
+- Explanation:
+  Legal date vs. planned date: the legally earliest end of the tenancy is the
+  end of the one-month notice period (about 4 weeks from today). The planned
+  move is in 5 weeks (35 days), so the notice ends about 4 to 7 days BEFORE
+  the move. This is compatible, but the tenant must plan housing for that gap
+  (or move earlier). The documents give no right to stay in the flat after the
+  notice period ends, so none is assumed.
+  Start of the period: Article L-214: "The notice period starts on the day the
+  landlord RECEIVES the notice letter." Receipt, not sending, is the start.
+  Rent: Article L-215: "The tenant only owes rent and charges for the duration
+  of the notice period, unless the home is occupied before the end of the
+  notice period by a new tenant, with the landlord's agreement." So rent is
+  owed for the whole notice period (€2,050.00 per month including charges,
+  lease section IV), even if the tenant leaves earlier, unless a new tenant
+  takes the home with the landlord's agreement. No further rent is owed
+  after the notice period ends, provided the tenant has left.
+  Option: to make the end of the notice period match the move exactly, deliver
+  the letter about one month before the move date.
+  Assumptions:
+  1. "Today" is the day of hand delivery against a signed receipt; no date is
+     given in the documents.
+  2. The letter states the reason and includes proof (L-213); no landlord
+     approval is assumed or needed.
+  3. One month is counted as one calendar month from the day of receipt (the
+     Code does not define the counting).
+  4. With recorded delivery, receipt comes later and the end date moves back
+     by the same number of days. If receipt takes more than about 4 to 7 days,
+     the notice would end after the 5-week move date.
+  5. The initial 3-year term (from 1 September 7412) has ended and the lease
+     was renewed by tacit agreement; this does not matter because L-212 allows
+     notice "at any time".
+  6. The home is unfurnished and a main residence, so Article L-210 applies.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 (Method of payment) | Rent payable "exclusively by direct debit" | L-220 a): clause that "requires the tenant to pay the rent by direct debit" |
+| Article 4.2 (Late payment) | Late payment incurs a penalty of 10% of the rent per week of delay | L-220 b): clause that "provides for penalties or fines for late payment of rent or charges" |
+| Article 7.3 (Insurance) | Home insured "exclusively with VOGON INSURANCE", exclusive partner of the landlord | L-220 d): clause that "requires the tenant to take out insurance with an insurer chosen by the landlord" |
+| Article 7.5 (Pets) | "Keeping any pet whatsoever in the home is strictly forbidden." | L-220 c): clause that "forbids the tenant from keeping a pet, except for species classified as dangerous" (a blanket ban exceeds the exception) |
+
+Effect (L-220): "A clause deemed unwritten has no effect: the rest of the
+contract continues to apply." Section VIII (inventory) is not forbidden: it
+does not make the tenant pay for it (L-220 e).

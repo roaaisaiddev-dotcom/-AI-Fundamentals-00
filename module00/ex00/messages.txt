@@ -1,0 +1,51 @@
+MESSAGE 1
+- Tool used: Claude
+- Original prompt: write me an email for my boss
+- Result:Claude asked for more details about the email's purpose and tone instead of writing the email.
+- Improved prompt:I am a project manager at Lumio, a company that manufactures lamps and lighting products. Our company is moving its headquarters to Magrathea, and I am planning to relocate in five weeks.
+
+Write a professional and polite email to my manager, Marek, asking about:
+- The exact date and time of the relocation.
+- What employees need to prepare before moving.
+- Which relocation expenses the company will cover.
+- How the relocation will affect our work responsibilities.
+
+Keep the email clear and concise, and include a suitable subject line, greeting, and closing.
+- Result:Claude generated a professional email addressing Marek and including all four requested questions. However, it did not include a subject line.
+- What made the difference:Adding context, a clear goal, specific questions, and formatting requirements helped Claude produce a more relevant and useful response without asking for additional information.
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt: dinner idea
+- Result:Claude suggested lemon garlic chicken with roasted potatoes and green beans, which takes about 40 minutes to prepare. The suggestion was general and did not consider the family size, children's ages, or the busy moving schedule.
+- Improved prompt:I am a busy project manager preparing to move to a new home in five weeks. I live with my partner and our two children, aged 6 and 9.
+Suggest a healthy and delicious dinner for our family of four, considering the following requirements:
+
+The meal should take no more than 30 minutes to prepare and cook.
+It should be suitable for both adults and children.
+Use simple, affordable, and easily available ingredients.
+Avoid spicy food.
+The meal should require minimal preparation and cleanup because we are busy packing for our move.
+
+Include the name of the dish, a list of ingredients with exact quantities for four people, step-by-step cooking instructions, and the total cooking and preparation time.
+- Result:Claude suggested a healthy, mild one-pot chicken and vegetable pasta with ingredient quantities, detailed cooking instructions, and an estimated total preparation and cooking time of 30 minutes. The meal was tailored to the family's needs and busy moving schedule.
+- What made the difference:Adding family details, dietary preferences, time constraints, and a specific response format helped Claude provide a more practical and personalized dinner suggestion.
+
+MESSAGE 3
+- Tool used: Claude
+- Original prompt: explain pensions 
+- Result:Claude provided a detailed explanation of pensions, including their types, contributions, investments, and retirement benefits. However, the explanation was lengthy and contained complex financial terms that would be difficult for a nine-year-old child to understand.
+- Improved prompt:I am a parent of a nine-year-old child who is asking why their grandmother no longer goes to work and how she receives money without having a job.
+Explain retirement and pensions in a way that a nine-year-old child can easily understand.
+Use the following requirements:
+
+Use simple, age-appropriate language.
+Explain why people retire and how pensions help them after retirement.
+Include a relatable example from everyday life.
+Avoid complex financial and economic terms.
+Use a warm and friendly tone.
+Keep the explanation under 150 words.
+Avoid country-specific pension laws and focus on the general concept.
+- Result:Claude explained retirement and pensions in simple, child-friendly language using a piggy bank as an everyday example. The explanation was short, friendly, and relevant to the child's question about their grandmother.
+- What made the difference:Specifying the target audience, age, context, language, and length transformed a complex financial explanation into a simple and relatable explanation that a nine-year-old child could understand.
+

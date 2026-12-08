@@ -9,8 +9,8 @@ FOOD SPOTTED IN THE FRIDGE
 
 DINNERS FOR THE NEXT 5 DAYS
 
-| Day | Dish | People | Fridge items used | Preparation time |
-|-----|------|--------|-------------------|------------------|
+| Day   | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
 | Day 1 | Mild chicken and rice skillet with peppers and carrots; dessert: Skyr with strawberries | 4 | Bell peppers, whole carrots, cherry tomatoes (as side), Skyr, strawberries | 30 min |
 | Day 2 | Ham, cheese and pepper frittata with lettuce and tomato salad; apple/pear slices with a Skyr and cream cheese dip | 4 | Eggs, ham, sliced cheese, bell pepper, lettuce salad, cherry tomatoes, pears/apples, Skyr, St Môret | 25 min |
 | Day 3 | Nut-free chicken pasta with fresh tomato-pepper-carrot sauce; dessert: fresh fruit salad. Allergy precaution (Sam): only newly bought, labeled nut-free products plus fresh whole produce; clean pans and utensils; no fridge jars, spreads, deli, dairy or almond milk | 5 | Whole carrots, bell peppers, cherry tomatoes, strawberries, oranges, pears/apples (fresh, washed whole produce only) | 30 min |
